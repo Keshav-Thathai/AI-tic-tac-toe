@@ -16,7 +16,7 @@ An interactive, full-stack **Tic-Tac-Toe web application** built with **Python &
 ## 🛠️ Tech Stack
 - **Backend:** Python 3, Flask
 - **Algorithm:** Minimax (Game Theory & Recursion)
-- **Frontend:** HTML5, CSS3 (Jinja2 Templates)
+- **Frontend:** HTML5, CSS3 
 - **Deployment:** Gunicorn & Render
 
 ---
@@ -26,19 +26,4 @@ An interactive, full-stack **Tic-Tac-Toe web application** built with **Python &
 2. **Score:** Terminal states are scored as `+1` (AI wins), `-1` (Player wins), or `0` (Draw).
 3. **Backtrack & Undo:** The AI resets each simulated move and selects the cell that maximizes its minimum guaranteed outcome.
 
----
 
-## 🚀 Run Locally
-
-```bash
-# 1. Clone the repository
-git clone https://github.com
-cd Unbeatable-AI-TicTacToe-Web
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Start the Flask server
-python app.py
-```
-Open `http://127.0.0.1:5000` in your browser to play.
